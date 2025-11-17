@@ -1,0 +1,173 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.android.wearable.datalayer"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:5:5-7:36
+12        android:name="android.hardware.camera"
+12-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:6:9-47
+13        android:required="false" />
+13-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:7:9-33
+14
+15    <permission
+15-->[androidx.core:core:1.17.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\cb2ea7988a7ce84383c148244b0dc3c7\workspace\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.android.wearable.datalayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.17.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\cb2ea7988a7ce84383c148244b0dc3c7\workspace\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.17.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\cb2ea7988a7ce84383c148244b0dc3c7\workspace\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.android.wearable.datalayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.17.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\cb2ea7988a7ce84383c148244b0dc3c7\workspace\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.17.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\cb2ea7988a7ce84383c148244b0dc3c7\workspace\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:9:5-38:19
+22        android:allowBackup="true"
+22-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.17.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\cb2ea7988a7ce84383c148244b0dc3c7\workspace\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:fullBackupOnly="true"
+26-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:11:9-38
+27        android:icon="@mipmap/ic_launcher"
+27-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:12:9-43
+28        android:label="@string/app_name"
+28-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:13:9-41
+29        android:testOnly="true" >
+30        <meta-data
+30-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:15:9-17:69
+31            android:name="com.google.android.gms.version"
+31-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:16:13-58
+32            android:value="@integer/google_play_services_version" />
+32-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:17:13-66
+33
+34        <activity
+34-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:19:9-28:20
+35            android:name="com.example.android.wearable.datalayer.MainActivity"
+35-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:20:13-41
+36            android:exported="true"
+36-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:21:13-36
+37            android:taskAffinity=".main"
+37-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:23:13-41
+38            android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+38-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:22:13-76
+39            <intent-filter>
+39-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:24:13-27:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:25:17-69
+40-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:25:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:26:17-77
+42-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:26:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <service
+46-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:30:9-37:19
+47            android:name="com.example.android.wearable.datalayer.MigrationDataLayerService"
+47-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:31:13-54
+48            android:exported="true" >
+48-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:32:13-36
+49            <intent-filter>
+49-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:33:13-36:29
+50                <action android:name="com.google.android.gms.wearable.NODE_MIGRATED" />
+50-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:34:17-88
+50-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:34:25-85
+51
+52                <data android:scheme="wear" />
+52-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:35:17-47
+52-->C:\Users\wardo\AndroidStudioProjects\wear-os-samples\DataLayer\Application\src\main\AndroidManifest.xml:35:23-44
+53            </intent-filter>
+54        </service>
+55
+56        <activity
+56-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\0fb87b86045342fe880751830f449b4e\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+57            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+57-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\0fb87b86045342fe880751830f449b4e\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+58            android:exported="false"
+58-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\0fb87b86045342fe880751830f449b4e\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+59            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+59-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\0fb87b86045342fe880751830f449b4e\workspace\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+60        <activity
+60-->[androidx.compose.ui:ui-tooling-android:1.9.4] C:\Users\wardo\.gradle\caches\9.1.0\transforms\c91541928703c897552069f6ae187149\workspace\transformed\jetified-ui-tooling\AndroidManifest.xml:23:9-25:39
+61            android:name="androidx.compose.ui.tooling.PreviewActivity"
+61-->[androidx.compose.ui:ui-tooling-android:1.9.4] C:\Users\wardo\.gradle\caches\9.1.0\transforms\c91541928703c897552069f6ae187149\workspace\transformed\jetified-ui-tooling\AndroidManifest.xml:24:13-71
+62            android:exported="true" />
+62-->[androidx.compose.ui:ui-tooling-android:1.9.4] C:\Users\wardo\.gradle\caches\9.1.0\transforms\c91541928703c897552069f6ae187149\workspace\transformed\jetified-ui-tooling\AndroidManifest.xml:25:13-36
+63
+64        <provider
+64-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:25:13-67
+66            android:authorities="com.example.android.wearable.datalayer.androidx-startup"
+66-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\38fd367d718bcf8ec6076ed70c09e214\workspace\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\wardo\.gradle\caches\9.1.0\transforms\9b4840e1a131801c042a52ab73b011a6\workspace\transformed\jetified-lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\wardo\.gradle\caches\9.1.0\transforms\9b4840e1a131801c042a52ab73b011a6\workspace\transformed\jetified-lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\wardo\.gradle\caches\9.1.0\transforms\9b4840e1a131801c042a52ab73b011a6\workspace\transformed\jetified-lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+75-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+76                android:value="androidx.startup" />
+76-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+77        </provider>
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\wardo\.gradle\caches\9.1.0\transforms\f9c85420f765d5672891a60d99c8fb96\workspace\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>

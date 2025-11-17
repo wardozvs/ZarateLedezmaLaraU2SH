@@ -1,0 +1,164 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.android.wearable.datalayer.Wearable-mergeDebugResources-54:/values-ar/values-ar.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\097a84dd9b223ca23604d8df5dd68b85\\workspace\\transformed\\core-1.16.0\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,148,250,345,448,551,653,767",
+                        "endColumns": "92,101,94,102,102,101,113,100",
+                        "endOffsets": "143,245,340,443,546,648,762,863"
+                    },
+                    "to": {
+                        "startLines": "27,28,29,30,31,32,33,80",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "1388,1481,1583,1678,1781,1884,1986,6740",
+                        "endColumns": "92,101,94,102,102,101,113,100",
+                        "endOffsets": "1476,1578,1673,1776,1879,1981,2095,6836"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\0fb87b86045342fe880751830f449b4e\\workspace\\transformed\\jetified-play-services-base-18.5.0\\res\\values-ar\\values.xml",
+                    "from": {
+                        "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
+                        "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
+                        "startOffsets": "193,293,433,551,652,786,910,1017,1115,1248,1348,1494,1612,1747,1889,1949,2011",
+                        "endColumns": "99,139,117,100,133,123,106,97,132,99,145,117,134,141,59,61,79",
+                        "endOffsets": "292,432,550,651,785,909,1016,1114,1247,1347,1493,1611,1746,1888,1948,2010,2090"
+                    },
+                    "to": {
+                        "startLines": "36,37,38,39,40,41,42,43,45,46,47,48,49,50,51,52,53",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "2272,2376,2520,2642,2747,2885,3013,3124,3356,3493,3597,3747,3869,4008,4154,4218,4284",
+                        "endColumns": "103,143,121,104,137,127,110,101,136,103,149,121,138,145,63,65,83",
+                        "endOffsets": "2371,2515,2637,2742,2880,3008,3119,3221,3488,3592,3742,3864,4003,4149,4213,4279,4363"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\753e0121ec9c9d46f98a2a6bf5dc6d2d\\workspace\\transformed\\jetified-compose-material3-1.5.4\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "2,10,18,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,451,854,1257,1378,1499,1588,1710,1801,1891,1991,2121,2228,2337,2452,2565,2674,2783,2903,2992,3084,3175",
+                        "endLines": "9,17,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44",
+                        "endColumns": "14,14,14,120,120,88,121,90,89,99,129,106,108,114,112,108,108,119,88,91,90,91",
+                        "endOffsets": "446,849,1252,1373,1494,1583,1705,1796,1886,1986,2116,2223,2332,2447,2560,2669,2778,2898,2987,3079,3170,3262"
+                    },
+                    "to": {
+                        "startLines": "2,10,18,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "105,501,904,7282,7403,7524,7613,7735,7826,7916,8016,8146,8253,8362,8477,8590,8699,8808,8928,9017,9109,9200",
+                        "endLines": "9,17,25,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104",
+                        "endColumns": "14,14,14,120,120,88,121,90,89,99,129,106,108,114,112,108,108,119,88,91,90,91",
+                        "endOffsets": "496,899,1302,7398,7519,7608,7730,7821,7911,8011,8141,8248,8357,8472,8585,8694,8803,8923,9012,9104,9195,9287"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\b40eaa91778177ac1a51978d7e79c7ea\\workspace\\transformed\\jetified-foundation-release\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,136,220",
+                        "endColumns": "80,83,85",
+                        "endOffsets": "131,215,301"
+                    },
+                    "to": {
+                        "startLines": "26,84,85",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "1307,7112,7196",
+                        "endColumns": "80,83,85",
+                        "endOffsets": "1383,7191,7277"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\569e99d5e47bca568c84a2d3276be622\\workspace\\transformed\\jetified-ui-release\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "187,276,359,454,552,637,718,824,908,989,1070,1153,1223,1307,1386,1465,1539,1615,1689",
+                        "endColumns": "88,82,94,97,84,80,105,83,80,80,82,69,83,78,78,73,75,73,120",
+                        "endOffsets": "271,354,449,547,632,713,819,903,984,1065,1148,1218,1302,1381,1460,1534,1610,1684,1805"
+                    },
+                    "to": {
+                        "startLines": "34,35,57,58,59,68,69,71,72,73,74,75,76,77,78,79,81,82,83",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "2100,2189,4741,4836,4934,5750,5831,6025,6109,6190,6271,6354,6424,6508,6587,6666,6841,6917,6991",
+                        "endColumns": "88,82,94,97,84,80,105,83,80,80,82,69,83,78,78,73,75,73,120",
+                        "endOffsets": "2184,2267,4831,4929,5014,5826,5932,6104,6185,6266,6349,6419,6503,6582,6661,6735,6912,6986,7107"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\04d7e1be9bc9e2be024cabb5711260b2\\workspace\\transformed\\jetified-play-services-basement-18.4.0\\res\\values-ar\\values.xml",
+                    "from": {
+                        "startLines": "4",
+                        "startColumns": "0",
+                        "startOffsets": "195",
+                        "endColumns": "125",
+                        "endOffsets": "320"
+                    },
+                    "to": {
+                        "startLines": "44",
+                        "startColumns": "4",
+                        "startOffsets": "3226",
+                        "endColumns": "129",
+                        "endOffsets": "3351"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\f5624d4e6b5649cf48bb973bb3c59a18\\workspace\\transformed\\jetified-horologist-compose-material-0.7.15\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,152,244,336,428,521,609,700",
+                        "endColumns": "96,91,91,91,92,87,90,85",
+                        "endOffsets": "147,239,331,423,516,604,695,781"
+                    },
+                    "to": {
+                        "startLines": "60,61,62,63,64,65,66,67",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "5019,5116,5208,5300,5392,5485,5573,5664",
+                        "endColumns": "96,91,91,91,92,87,90,85",
+                        "endOffsets": "5111,5203,5295,5387,5480,5568,5659,5745"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\f532cd83a6bf4d41e1bde8e0a7ac66f8\\workspace\\transformed\\wear-1.3.0\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "55,178,300,428,538",
+                        "endColumns": "122,121,127,109,110",
+                        "endOffsets": "173,295,423,533,644"
+                    },
+                    "to": {
+                        "startLines": "54,55,56,105,106",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "4368,4491,4613,9292,9402",
+                        "endColumns": "122,121,127,109,110",
+                        "endOffsets": "4486,4608,4736,9397,9508"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\wardo\\.gradle\\caches\\9.1.0\\transforms\\9befb80d27b90b0b91cc6c7869451823\\workspace\\transformed\\jetified-material\\res\\values-ar\\values-ar.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "87",
+                        "endOffsets": "138"
+                    },
+                    "to": {
+                        "startLines": "70",
+                        "startColumns": "4",
+                        "startOffsets": "5937",
+                        "endColumns": "87",
+                        "endOffsets": "6020"
+                    }
+                }
+            ]
+        }
+    ]
+}
